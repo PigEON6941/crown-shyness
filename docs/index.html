@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10291e">
+<meta name="description" content="Explore crown shyness in Shanghai Binjiang Forest Park. Compare two canopy photographs, model branch motion and investigate the chemistry of leaf litter and soil.">
+<title>Crown Shyness · Canopy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23193022'/%3E%3Cpath fill='%23dbef94' d='M8 32Q5 9 33 6Q34 31 12 32L27 13Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol viewBox="0 0 48 48" id="leaf">
+<path d="M5 43C13 34 21 22 30 15M12 35C8 21 13 11 24 5C20 14 24 23 12 35ZM17 29C28 28 38 24 44 4C33 10 21 7 17 29ZM10 37C24 35 29 26 43 28C35 38 27 43 10 37ZM12 34Q14 24 17 19M25 23Q35 16 38 12M17 37Q26 37 34 32"/>
+</symbol>
+<symbol viewBox="0 0 24 24" id="globe"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 9h18M3 15h18"/></symbol>
+<symbol viewBox="0 0 24 24" id="scan"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol viewBox="0 0 24 24" id="expand"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+<symbol viewBox="0 0 24 24" id="cam"><path d="M3 7h4L9 4h6l2 3h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol viewBox="0 0 24 24" id="plus"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol viewBox="0 0 24 24" id="close"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol viewBox="0 0 24 24" id="reset"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="table"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 10v10"/></symbol>
+<symbol viewBox="0 0 24 24" id="light"><circle cx="12" cy="12" r="4"/><path d="M2 12h2m16 0h2M12 2v2m0 16v2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="wind"><path d="M2 8h10a3 3 0 1 0-3-3M3 12h16a2.5 2.5 0 1 0-2.5-2.5M2 16h11a3 3 0 1 1-3 3"/></symbol>
+<symbol viewBox="0 0 24 24" id="ruler"><path d="M2 16 16 2l6 6L8 22ZM6 12l3 3m.5-6.5 2 2m1.5-5.5 3 3"/></symbol>
+</svg>
+<a class="skip" href="#lab" data-zh="跳至图像实验">Skip to the image lab</a>
+<header id="mast">
+  <div class="wrap navbar">
+    <a class="brand" href="#overview" aria-label="Canopy"><svg class="icon"><use href="#leaf"/></svg>Canopy</a>
+    <nav id="nav" aria-label="Sections" data-za="页面导航">
+      <a href="#overview" aria-current="location" data-zh="概览">Overview</a>
+      <a href="#lab" data-zh="图像实验">Image Lab</a>
+      <a href="#biology" data-zh="生物学">Biology</a>
+      <a href="#physics" data-zh="物理">Physics</a>
+      <a href="#chemistry" data-zh="化学">Chemistry</a>
+      <a href="#field" data-zh="实地数据">Field Data</a>
+      <a href="#team" data-zh="团队">Team</a>
+    </nav>
+    <div class="nav-end">
+      <button type="button" id="language" aria-label="切换到中文" data-za="Switch to English"><svg class="icon"><use href="#globe"/></svg><span data-zh="EN">中文</span></button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-za="菜单"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero" id="overview" aria-labelledby="title">
+  <div class="scenery" aria-hidden="true">
+    <img id="cover-a" data-file="crown-a" alt="" class="visible" fetchpriority="high">
+    <img id="cover-b" data-file="crown-b" alt="">
+  </div>
+  <div class="wrap hero-wrap">
+    <div class="hero-body">
+      <div class="eyebrow" data-zh="IBDP 跨学科科学项目">Collaborative Sciences Project</div>
+      <h1 id="title"><span data-zh="树冠">Crown</span> <em data-zh="羞避">Shyness</em></h1>
+      <p data-zh="从树下抬头看，两侧树冠像拼图一样吻合。为什么它们之间还留着一道弯弯曲曲的缝？">Neighbouring treetops fit together like puzzle pieces. Why does a ribbon of sky run between them?</p>
+      <a href="#lab" class="cta"><svg class="icon"><use href="#scan"/></svg><span data-zh="进入图像实验">Explore the image lab</span></a>
+    </div>
+    <div class="hero-base">
+      <a href="#lab" class="scroll"><i></i><span data-zh="向下探索">Scroll to explore</span></a>
+      <div class="film">
+        <span class="film-label"><svg class="icon"><use href="#cam"/></svg><span data-zh="实地照片">Field photos</span></span>
+        <button type="button" class="mini" data-photo="a" aria-label="Show field photo A" data-za="显示实地照片 A" aria-pressed="true"><img data-file="crown-a" alt=""></button>
+        <button type="button" class="mini" data-photo="b" aria-label="Show field photo B" data-za="显示实地照片 B" aria-pressed="false"><img data-file="crown-b" alt=""></button>
+        <button type="button" id="full" aria-label="View full photograph" data-za="查看完整照片"><svg class="icon"><use href="#expand"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="annot" id="annot">
+    <button type="button" id="note-toggle" aria-controls="note" aria-expanded="false">
+      <span class="pin"></span><svg viewBox="0 0 95 42" aria-hidden="true"><path d="M0 42 42 1H95"/></svg><span class="pin-title" data-zh="冠间缝隙">Canopy gap</span>
+    </button>
+    <aside id="note" hidden>
+      <button type="button" id="note-close" aria-label="Close note" data-za="关闭注释"><svg class="icon"><use href="#close"/></svg></button>
+      <b data-zh="沿着树冠边缘看">Follow the edges</b>
+      <p data-zh="相邻树冠之间有一条连续的亮带。我们把这种边界分明、彼此留有空隙的现象称为树冠羞避。">A continuous strip of sky traces the edges of adjacent crowns. This pattern of distinct, separated crowns is called crown shyness.</p>
+    </aside>
+  </div>
+</section>
+<section class="section lab" id="lab" aria-labelledby="lab-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="计算机科学">Computer Science</div>
+    <h2 id="lab-title" data-zh="照片里有多少天空？">How much sky can we see?</h2>
+    <p class="lead" data-zh="我们在公园拍了两张仰视照片。拖动分界线检查浅绿色的识别区域，再试试只保留和标记点相连的部分。">Drag the divider across either park photo to check the pale green pixels. Then try counting only the ones connected to a point in the gap.</p>
+    <div class="lab-layout">
+      <figure class="lab-photo">
+        <div class="compare" id="compare">
+          <img id="original" data-file="crown-a" alt="Upward photograph of two leafy crowns" data-zalt="两侧树冠枝叶浓密的仰拍照片">
+          <canvas id="mask" width="1280" height="1707" aria-hidden="true"></canvas>
+          <div class="compare-tags"><span data-zh="原图">Original</span><span data-zh="二值图">Mask</span></div>
+          <div class="split" aria-hidden="true"><i></i></div>
+          <i id="seed" hidden aria-hidden="true"></i>
+          <input id="divider" type="range" min="0" max="100" value="52" aria-label="Amount of original photo visible" data-za="调整原图显示比例">
+        </div>
+        <figcaption><span id="photo-caption"></span><button id="enlarge" aria-label="Open original image" data-za="放大原图"><svg class="icon"><use href="#expand"/></svg></button></figcaption>
+      </figure>
+      <div class="controls">
+        <div class="photo-choose" role="group" aria-label="Image selection" data-za="切换照片">
+          <button class="choice" data-photo="a" aria-pressed="true"><img data-file="crown-a" alt=""><span data-zh="照片 A">Photo A</span></button>
+          <button class="choice" data-photo="b" aria-pressed="false"><img data-file="crown-b" alt=""><span data-zh="照片 B">Photo B</span></button>
+        </div>
+        <label class="mode"><input type="checkbox" id="connected" role="switch"><i></i><span data-zh="只保留与标记点相连的亮区">Keep only the connected opening</span></label>
+        <div id="stats" aria-live="polite" aria-atomic="true">
+          <div class="readout"><output id="ratio" for="threshold connected">—</output><span id="metric">bright pixels</span></div>
+          <p class="muted" id="count"></p>
+        </div>
+        <div class="param">
+          <div class="between"><label for="threshold" data-zh="亮度阈值">Brightness threshold</label><output id="t" for="threshold">128</output></div>
+          <input type="range" id="threshold" min="0" max="255" value="128">
+          <div class="between muted"><span data-zh="0　黑">0 &nbsp; Black</span><span data-zh="白　255">White &nbsp; 255</span></div>
+        </div>
+        <div class="bars">
+          <div><b>A</b><div class="track"><i id="bar-a"></i></div><output id="score-a"></output></div>
+          <div><b>B</b><div class="track"><i id="bar-b"></i></div><output id="score-b"></output></div>
+        </div>
+        <p class="insight" id="insight"></p>
+        <div class="actions"><button id="restart"><svg class="icon"><use href="#reset"/></svg><span data-zh="重置">Reset</span></button><button id="csv"><svg class="icon"><use href="#table"/></svg><span data-zh="导出分析数据 CSV">Export analysis CSV</span></button></div>
+        <p id="status" role="status"></p>
+      </div>
+    </div>
+    <details class="method">
+      <summary data-zh="算法如何计算？">How does the algorithm work?</summary>
+      <div class="explain">
+        <div><h3 data-zh="把像素分成两类">Classify each pixel</h3>
+          <p data-zh="程序逐一读取原图的 2,184,960 个像素，将红、绿、蓝三个通道加权后四舍五入，得到 0 至 255 的灰度值 Y。">For each of the 2,184,960 pixels in the full photograph, we combine the red, green and blue channels into a grey value Y from 0 to 255.</p>
+          <code>Y = round(0.299R + 0.587G + 0.114B)</code>
+          <p data-zh="当 Y ≥ 阈值 T 时，程序认为它是亮像素。浅绿色表示最终计入的像素。将计入的像素数除以整张照片的像素数，再乘以 100%，就得到占比。">A pixel is bright if Y ≥ threshold T. Pale green marks the pixels we keep. Divide the count by the total number of pixels in the photograph and multiply by 100 to get the percentage.</p>
+          <p data-zh="开启连通模式后，从缝隙内人工选的一个点出发，只沿上、下、左、右四个方向走过亮像素。A 的起点是 (665, 880)，B 是 (812, 819)。坐标从左上角 (0, 0) 算起。如果起点本身低于阈值，结果为零。">In connected mode, start at a hand-picked pixel in the opening. Follow bright neighbours up, down, left or right. A starts at (665, 880) and B at (812, 819), counting from (0, 0) at the top left. A seed below the threshold gives an empty result.</p>
+        </div>
+        <div><h3 data-zh="换个阈值再试">Check the threshold</h3>
+          <p id="sensitivity"></p>
+          <p id="connection-test"></p>
+          <p data-zh="算法也会计入叶间小孔和反光的叶片。相机曝光和视角会影响结果。要测量真实的冠间距，还需要比例尺和空间位置。">Gaps within a crown and reflective leaves can also pass the test. Exposure and camera angle affect the result. Measuring the distance between crowns would require scale and depth information.</p>
+          <a class="ref" href="https://www.mdpi.com/2072-4292/1/4/1298" target="_blank" rel="noopener noreferrer">Pekin &amp; Macfarlane (2009)</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+<section id="biology" class="section biology" aria-labelledby="bio-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="生物学">Biology</div>
+    <h2 id="bio-title" data-zh="是什么让树冠保持距离？">What keeps crowns apart?</h2>
+    <div class="bio-grid">
+      <div>
+        <p class="lead" data-zh="生物组从光合作用提出了一个问题。朝向邻树的枝条如果长期处于阴影里，会不会长得更慢？">Our biology team started with a question about photosynthesis. Could a branch grow more slowly if a neighbouring crown kept it in shade?</p>
+        <details open>
+          <summary data-zh="光照与枝条生长">Light and branch growth</summary>
+          <p data-zh="弱光下，叶片通过光合作用固定的碳可能减少。如果相邻树冠挡住侧面的光，朝内的枝梢可能比朝外的枝梢长得慢。我们还没有跟踪枝梢生长。">In low light, a leaf may fix less carbon through photosynthesis. If a neighbouring crown blocks light from the side, shoots facing it might grow more slowly than those facing open sky. We have yet to track those shoots.</p>
+          <p data-zh="植物还可能通过红光与远红光的比例感知邻株。幼苗实验发现了这种反应，但公园里的树是否会因此改变枝条伸展方向，仍需验证。">Plants can also sense neighbours through changes in the ratio of red to far-red light. Experiments on seedlings found this response. Whether it alters branch extension in our trees remains an open question.</p>
+          <a class="ref" href="https://pubmed.ncbi.nlm.nih.gov/17735851/" target="_blank" rel="noopener noreferrer">Ballaré et al. (1990)</a>
+        </details>
+        <details>
+          <summary data-zh="风与枝梢碰撞">Wind and abrasion</summary>
+          <p data-zh="树冠随风摇摆时，反复碰撞可能损伤外缘的嫩枝。在加拿大一项为期六年的扭叶松研究中，研究者用绳索限制树木摆动，发现枝条磨损减少，树冠向侧方生长得更多。">When crowns sway into each other, repeated contact can damage growing tips. In a six-year Canadian study, researchers tethered lodgepole pines to restrict sway. These trees showed less abrasion and more lateral crown growth.</p>
+          <p data-zh="现场照片只记录了拍摄瞬间的树冠位置。要知道两边枝梢是否会碰到，需要在有风时同时追踪两侧枝梢。">Our photographs capture a single instant. To check for contact we would need to track both tips at the same time as the wind blows.</p>
+          <a class="ref" href="https://besjournals.onlinelibrary.wiley.com/doi/10.1111/j.1365-2745.2006.01121.x" target="_blank" rel="noopener noreferrer">Meng et al. (2006)</a>
+        </details>
+        <details>
+          <summary data-zh="昆虫会受到什么影响？">Could gaps affect insects?</summary>
+          <p data-zh="相邻树冠之间的缝隙可能让食叶昆虫更难沿树枝爬到另一棵树上。这两组照片没有记录昆虫移动，也无法用来比较虫害程度。">A gap might make it harder for leaf-eating insects to crawl from one tree to another. Our photographs do not show insects crossing the gap or allow us to compare levels of damage.</p>
+          <a class="ref" href="https://www.nhm.ac.uk/discover/crown-shyness-are-trees-social-distancing.html" target="_blank" rel="noopener noreferrer">Natural History Museum, London</a>
+        </details>
+      </div>
+      <figure class="graph">
+        <h3 data-zh="光合作用对光照的响应">The light response of a leaf</h3>
+        <div class="formula" aria-label="Photosynthesis equation" data-za="光合作用简式">
+          <span>6CO₂ + 6H₂O</span><span class="reaction"><small data-zh="光能">light</small>⟶</span><span>C₆H₁₂O₆ + 6O₂</span>
+        </div>
+        <svg class="curve" viewBox="0 0 460 290" role="img" aria-label="Photosynthetic rate rises with light intensity then levels off" data-za="光合速率随光照强度增加而升高，随后逐渐趋于平稳">
+          <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cce693" stop-opacity=".23"/><stop offset="1" stop-color="#cce693" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="currentColor" opacity=".22" stroke-dasharray="3 5"><path d="M58 54H440M58 115H440M58 176H440M153 54V236M249 54V236M345 54V236"/></g>
+          <path d="M58 236C102 128 155 77 222 62S365 54 440 54V236Z" fill="url(#area)"/>
+          <path stroke="currentColor" opacity=".8" d="M58 22V236H442" fill="none"/>
+          <path d="M58 236C102 128 155 77 222 62S365 54 440 54" fill="none" stroke="#d5ef90" stroke-width="3.5"/>
+          <g fill="currentColor"><text x="250" y="274" text-anchor="middle" data-zh="光照强度">Light intensity</text><text transform="translate(21 131) rotate(-90)" text-anchor="middle" data-zh="光合速率">Photosynthetic rate</text><text x="175" y="142" data-zh="光照受限区">Light-limited</text><text x="324" y="33" data-zh="光饱和区">Saturation</text></g>
+          <path d="M130 120 164 136M313 50 324 37" stroke="#d5ef90" fill="none"/><circle cx="130" cy="120" r="4.5" fill="#d5ef90"/><circle cx="313" cy="53" r="4.5" fill="#d5ef90"/>
+        </svg>
+        <figcaption data-zh="示意曲线。其他条件不变时，弱光下增加光照可提高光合速率。接近光饱和后，继续增加光照的作用很小。">Conceptual curve. With other conditions held constant, more light increases photosynthesis at low intensities. Near saturation, extra light has little effect.</figcaption>
+        <a class="ref" href="https://www.monash.edu/student-academic-success/biology/photosynthesis/factors-affecting-photosynthesis" target="_blank" rel="noopener noreferrer">Monash University</a>
+      </figure>
+    </div>
+  </div>
+</section>
+<section id="physics" class="section physics" aria-labelledby="physics-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="物理 · 现场测距">Physics · Field measurements</div>
+    <h2 id="physics-title" data-zh="两组树，三条测距线">Two pairs, three measurements</h2>
+    <p class="lead" data-zh="我们在公园拍了两组树。两条测距线沿树向上，另一条沿地面延伸。点击标有距离的照片，可以查看完整的测距线。">We photographed two pairs of trees in the park. Two measurement lines run up beside the trees and a third runs along the ground. Open a photograph to inspect the full line.</p>
+    <div class="pair-study" id="pair-chart"></div>
+    <div class="pair-source">
+      <p class="muted" data-zh="编号和树种沿用物理报告。照片未标组号，我们按图中读数和报告表 1 暂时配对。三条线都没有直接量到冠隙宽度。">Pair IDs and tree names come from the physics report. We tentatively matched the unlabelled photographs to Table 1 by their readings. None of the lines measures the gap between crowns.</p>
+      <button type="button" id="pair-csv"><svg class="icon"><use href="#table"/></svg><span data-zh="导出两组记录 CSV">Export both pairs as CSV</span></button>
+    </div>
+    <article class="motion-study" aria-labelledby="model-heading">
+      <div>
+        <div class="eyebrow" data-zh="原理示意 · 无实测比例">Conceptual model · Not to scale</div>
+        <h3 id="model-heading" data-zh="风吹过时，缝隙会变窄吗？">When does the gap narrow?</h3>
+        <p data-zh="风能让两边的枝梢一起移动。假如它们同时向左移动相同距离，缝宽就保持不变。如果它们相向移动，缝隙就会变窄。试着切换右图的三种状态。">Wind can move both branch tips together. If they move the same distance to the left, the gap stays the same. If they move towards each other, it narrows. Try the three positions in the diagram.</p>
+        <p class="eq" aria-label="Separation equals initial gap plus right displacement minus left displacement" data-za="剩余间距等于初始间距加右侧位移再减左侧位移">d = w + x₂ − x₁</p>
+        <p class="muted" data-zh="w 是初始间距，x₁ 和 x₂ 是同一时刻左、右枝梢相对起点的位移，向右为正。图中只演示相对运动。静态照片和手机风速记录都不能给出枝梢的同步位移。">Here w is the initial gap. The displacements x₁ and x₂ describe the left and right tips at the same instant, with rightward taken as positive. Neither a still photograph nor a wind reading gives us those two displacements.</p>
+      </div>
+      <figure class="motion-figure">
+        <div id="motion-switch" role="group" aria-label="Illustrative motion" data-za="示意运动模式">
+          <button type="button" data-motion="rest" data-zh="静止" aria-pressed="false">At rest</button>
+          <button type="button" data-motion="together" data-zh="同向等距" aria-pressed="true">Together</button>
+          <button type="button" data-motion="inward" data-zh="相向" aria-pressed="false">Inward</button>
+        </div>
+        <svg viewBox="0 -36 580 249" id="twig-view" aria-hidden="true">
+          <defs>
+            <g id="twig-shape">
+              <path d="M-355 205 Q-205 180 -146 139 T0 112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="6"/>
+              <path d="M-188 160 Q-160 98 -167 62 M-129 130 Q-99 148 -51 167 M-80 115 Q-80 89 -48 64 M-229 177 Q-237 120 -281 92" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.5"/>
+              <g fill="currentColor">
+                <path d="M-48 65Q-45 31 -8 28Q-13 65 -48 65M-71 89Q-105 73 -91 41Q-62 54 -71 89M-53 166Q-31 151 -5 181Q-37 196 -53 166M-102 146Q-72 156 -88 198Q-120 174 -102 146"/>
+                <path d="M-167 69Q-203 59 -198 19Q-159 26 -167 69M-169 94Q-155 50 -118 54Q-124 91 -169 94M-176 130Q-224 130 -236 86Q-190 80 -176 130M-277 97Q-271 55 -227 55Q-233 95 -277 97M-281 92Q-321 64 -305 28Q-272 51 -281 92"/>
+              </g>
+            </g>
+          </defs>
+          <path d="M220 74V155M360 74V155" stroke="#81a383" stroke-dasharray="4 5" stroke-width="1.5"/>
+          <g id="tip-left"><use href="#twig-shape" color="#234f36"/><circle cy="112" r="6.5" fill="#173d23"/></g>
+          <g id="tip-right"><use href="#twig-shape" color="#688443"/><circle cy="112" r="6.5" fill="#44621e"/></g>
+          <path id="measure-line" stroke="#98511d" stroke-width="2" fill="none"/>
+          <text id="model-width" y="0" text-anchor="middle" fill="#193b27" font-size="31" font-weight="600"></text>
+        </svg>
+        <figcaption aria-live="polite"><strong id="model-math"></strong><span id="model-comment"></span></figcaption>
+      </figure>
+    </article>
+    <div id="relative-light" class="light-study">
+      <div class="eyebrow" data-zh="物理报告的解释">The report’s interpretation</div>
+      <h3 data-zh="什么可能影响树冠的生长？">What could shape the crowns?</h3>
+      <p data-zh="物理报告的作者倾向于用光照解释缝隙的形成。她认为，枝梢对邻树遮光的反应可能起主要作用，树冠的疏密也可能影响缝隙的形状。她认为风致摩擦在这里的作用可能较小，对虫害传播的解释则把握较低。">The author of the physics report favours a response to shade. She suggests that branches may grow differently near a neighbouring crown and that foliage density may also shape the opening. She gives less weight to wind abrasion here and sees little evidence on insect movement.</p>
+      <p data-zh="两组照片都能看到树冠之间的天空，但无法确定缝隙是怎么形成的。要检验这些解释，需要在同一组树上反复记录光照、枝梢生长和刮风时的接触情况。">We can see sky between the crowns in both photographs. To tell why the gaps formed, we would need repeated observations of light, shoot growth and contact in the wind on the same trees.</p>
+    </div>
+  </div>
+</section>
+<section id="chemistry" class="section chemistry" aria-labelledby="chem-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="化学 · 上海滨江森林公园">Chemistry · Shanghai Binjiang Forest Park</div>
+    <h2 id="chem-title" data-zh="树冠间隙下的落叶有什么不同？">What changes on the forest floor?</h2>
+    <p class="lead" data-zh="化学组比较了三处地面的落叶、表土和树上的叶片。报告中，树冠密接处的落叶总酚含量最高，间隙下居中，林缘草地最低。换一个指标，顺序还会一样吗？">The chemistry team compared fallen leaves, topsoil and living leaves across three zones. They reported the most phenolics in litter under closed crowns, less beneath a gap and the least on open grass. Does the pattern hold for other measurements?</p>
+    <div class="chem-layout">
+      <div class="chem-picker">
+        <label for="chem-metric" data-zh="比较指标">Compare a measurement</label>
+        <div class="chem-select"><select id="chem-metric"></select></div>
+        <div class="chem-fact" aria-live="polite" aria-atomic="true">
+          <strong id="chem-delta"></strong>
+          <p id="chem-reading"></p>
+        </div>
+        <p class="muted" id="chem-method"></p>
+      </div>
+      <figure class="chem-plot" aria-labelledby="chem-name" aria-describedby="chem-source">
+        <figcaption><h3 id="chem-name"></h3><span id="chem-unit"></span></figcaption>
+        <div class="chem-zones" id="chem-zones"></div>
+        <div class="chem-key" id="chem-key"></div>
+      </figure>
+    </div>
+    <div class="chem-meta">
+      <p id="chem-source" class="muted" data-zh="数据来自化学分项观测报告第 4 节（2026 年 12 月 16 日）。报告列出每区 5 个样方的汇总值，未附逐样方记录。A、B、C 仅指采样环境，与照片 A、B 和树对 P1、P2 无对应关系。">Source · Section 4 of the team’s chemistry report, dated 16 December 2026. It gives summaries for five plots per zone without individual plot records. The zone letters are independent of photos A and B and tree pairs P1 and P2.</p>
+      <button type="button" id="chem-csv"><svg class="icon"><use href="#table"/></svg><span data-zh="导出化学汇总 CSV">Export chemistry CSV</span></button>
+    </div>
+    <details class="method">
+      <summary data-zh="查看三区汇总表与测量方法">Compare all three zones and methods</summary>
+      <div class="chem-table-wrap" tabindex="0" role="region" aria-label="Chemistry summary table" data-za="化学数据汇总表">
+        <table class="chem-table">
+          <caption data-zh="报告所列均值 ± 标准差。总酚与缩合单宁的比值仅列点估计。">Reported means ± standard deviations. The report gives only a single ratio of phenolics to tannins per zone.</caption>
+          <thead><tr><th scope="col" data-zh="指标">Measurement</th><th scope="col" data-zh="A · 间隙下">A · Gap</th><th scope="col" data-zh="B · 密接区">B · Closed</th><th scope="col" data-zh="C · 林缘草地">C · Open</th></tr></thead>
+          <tbody id="chem-table-body"></tbody>
+        </table>
+      </div>
+      <div class="explain">
+        <div><h3 data-zh="取样与测量">Sampling and analysis</h3>
+          <p data-zh="报告描述了上午 9 时至 11 时 30 分的一次取样。每个样方收集凋落物、0–5 cm 表土混合样及成熟叶。落叶以黄连木为主。每份样品平行测量三次，只代表同一份样品。">The report describes one visit from 09:00 to 11:30. Each plot supplied litter, a composite topsoil sample from 0–5 cm and mature leaves. Most fallen leaves came from Chinese pistache. The three readings per sample were technical repeats.</p>
+          <p data-zh="化学组用水浸提落叶，测定 pH 和电导率，再用显色法估算总酚和缩合单宁。GAE 表示没食子酸当量，CE 表示儿茶素当量。其他还原性物质也可能让总酚读数偏高。">The team measured pH and conductivity in a water extract of litter. Colour tests estimated total phenolics in gallic acid equivalents (GAE) and condensed tannins in catechin equivalents (CE). Other reducing substances can raise the apparent phenolic reading.</p>
+        </div>
+        <div><h3 data-zh="这些差异有多可靠？">How reliable are the differences?</h3>
+          <p data-zh="同一棵树下的几个样方可能共享环境。每区 5 个样方不能直接当作 5 棵独立的树。按表中的样本数、均值和标准差复算，部分方差分析结果也与报告不符。这里仅比较描述性数据。">Plots under the same tree may share conditions. Five plots do not establish five independent trees. Some reported ANOVA results could not be reproduced from the sample sizes, means and standard deviations. We therefore compare the summaries descriptively.</p>
+          <p data-zh="化学报告与测距照片对线段的解释不一致。这里沿用照片可核对的方向和读数。光线与风速截图缺少分区标记，无法与三区化学结果配对。">The chemistry report interprets the measurement lines differently from the photographs. We retain only the directions and readings visible in the images. The light and wind screenshots lack zone labels, so we cannot pair them with the chemical readings.</p>
+        </div>
+      </div>
+    </details>
+    <article class="chem-story">
+      <h3 data-zh="是落叶影响树冠，还是树冠影响落叶？">Could the gap itself change the litter?</h3>
+      <div>
+        <p data-zh="间隙下落叶的总酚和浸提液电导率分别比密接区低 23.5% 和 22.2%。化学组提出，雨水可能带走一部分可溶物，光照也可能加快酚类氧化。落叶输入量的差异同样值得考虑。">Beneath the gap, reported litter phenolics were 23.5% lower and extract conductivity was 22.2% lower than under closed crowns. The team suggests that rain could wash out soluble compounds and sunlight could speed up oxidation. The amount of litter falling in each zone could also matter.</p>
+        <p data-zh="地面的化学差异可能是冠层疏密造成的结果。一次取样没有记录香樟挥发物或枝梢生长，无法证明酚类阻止了枝条伸展。要检验这个解释，可以跨季节追踪多组独立树对，记录落叶量、酚类含量和枝梢伸长量的变化。">Canopy cover could itself produce the chemical differences. This single visit measured neither camphor volatiles nor shoot growth, so it cannot establish that phenolics inhibited branches. Following independent tree pairs across seasons would let us compare changes in litter input, phenolics and shoot extension over time.</p>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="field" class="section field" aria-labelledby="field-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="上海滨江森林公园 · 实地考察">Fieldwork · Shanghai Binjiang Forest Park</div>
+    <h2 id="field-title" data-zh="现场记录了什么？">What did we record?</h2>
+    <p class="lead" data-zh="点开下方的照片或风速记录，核对原始截图上的读数和单位。">Open a photograph or wind record below to check the readings and units in the original image.</p>
+    <div class="tabs" role="tablist" aria-label="Field data" data-za="实地数据分类">
+      <button role="tab" id="light-tab" aria-controls="light-panel" aria-selected="true"><svg class="icon"><use href="#light"/></svg><span data-zh="光线">Light</span></button>
+      <button role="tab" id="wind-tab" aria-controls="wind-panel" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#wind"/></svg><span data-zh="风速">Wind</span></button>
+      <button role="tab" id="distance-tab" aria-controls="distance-panel" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#ruler"/></svg><span data-zh="测距">Distance</span></button>
+    </div>
+    <div class="panel" id="light-panel" role="tabpanel" aria-labelledby="light-tab">
+      <div>
+        <h3 data-zh="四张色温截图">Four colour temperature readings</h3>
+        <p class="muted" data-zh="截图没有标明树对、测点或冠内外位置。读数按图片上传顺序展示。">The screenshots do not identify the pair, the point of measurement or whether it was under a crown. Readings are shown in upload order.</p>
+        <div id="light-records" class="records"></div>
+      </div>
+      <div class="finding">
+        <h3 data-zh="光的颜色与强度">Light colour and intensity</h3>
+        <p data-zh="四张仪表截图显示的单位都是 K（开尔文），对应相关色温。色温描述光的颜色，不能据此算出树冠挡住了多少光。">All four displays show kelvin (K), the unit for correlated colour temperature. It describes the colour of light. These values cannot tell us how much light the canopy blocked.</p>
+        <p data-zh="要比较树下和空地的相对照度，需要在同一时间、两个位置分别测量照度。这里的色温读数无法用于计算这个比值。">A relative illuminance comparison needs simultaneous illuminance readings under the trees and in the open. The colour temperature readings cannot supply that ratio.</p>
+        <p class="next" data-zh="下次测量时，同步记录冠内外的光合光子通量密度（PPFD），标出树种、位置和时间，并在多棵树上重复。">Next time, measure photosynthetic photon flux density (PPFD) under and outside each crown at the same time. Label each location and repeat across trees.</p>
+        <div class="refs"><a class="ref" href="https://apps.apple.com/gb/app/light-meter-lm-3000/id1554264761" target="_blank" rel="noopener noreferrer">LM-3000</a><a class="ref" href="https://ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-823/SPES-823.pdf#page=2" target="_blank" rel="noopener noreferrer">Virginia Tech</a></div>
+      </div>
+    </div>
+    <div class="panel" id="wind-panel" role="tabpanel" aria-labelledby="wind-tab" hidden>
+      <div>
+        <h3 data-zh="三段风速记录">Three wind records</h3>
+        <div class="legend"><span data-zh="平均风速">Mean</span><span data-zh="最大阵风">Peak gust</span><b>km/h</b></div>
+        <div id="wind-records"></div>
+        <p class="muted" data-zh="时间来自截图状态栏。数值取自应用保存的整数摘要。时长各不相同，三段记录之间没有连续数据。">Times come from the phone clock. Values use the rounded, saved summaries. The intervals differ in length and do not form a continuous series.</p>
+      </div>
+      <div class="finding">
+        <h3 data-zh="有风时，树冠碰到了吗？">Did the crowns touch?</h3>
+        <p data-zh="09:03 的截图中，31 秒内的平均风速为 16 km/h，最大阵风达 41 km/h。它是三段记录中最高的阵风读数。">The 09:03 screenshot shows a mean of 16 km/h over 31 seconds and a peak gust of 41 km/h, the highest of the three saved peaks.</p>
+        <p data-zh="09:26 的表盘显示 36.7 km/h，保存时取整为 37 km/h。09:43 的实时表盘为空，但保存的摘要仍有读数。">At 09:26 the dial shows 36.7 km/h, rounded to 37 in the saved summary. The last dial is blank, but its saved summary still contains readings.</p>
+        <p class="next" data-zh="三张截图没有树对编号或测量高度。我们把它们作为当天的环境记录。要判断树冠是否碰撞，还需要同步拍摄枝梢。">The screenshots do not identify the tree pair or sensor height. They give context for the visit. Checking for contact would also require simultaneous footage of the branch tips.</p>
+      </div>
+    </div>
+    <div class="panel" id="distance-panel" role="tabpanel" aria-labelledby="distance-tab" hidden>
+      <div><h3 data-zh="照片中的测距线">Distance annotations</h3><div id="distance-records" class="distances"></div></div>
+      <div class="finding"><h3 data-zh="每条线量的是什么？">What did each line measure?</h3>
+      <p data-zh="两张照片的线条沿树向上，另一张沿地面延伸。照片没有完整标明每条线的起止点，也没有说明三张图是否对应同一对树。">Two lines run upwards beside trees and one runs along the ground. The images do not fully identify their endpoints or link all three measurements to one pair of trees.</p>
+      <p data-zh="物理报告把 8.33 m 和 13.98 m 列为树高，把 4.87 m 列为树干间距。照片能核对线段上的读数，无法独立确认树高或树干间距的测量方法。">The report lists 8.33 m and 13.98 m as tree heights and 4.87 m as trunk spacing. The photographs confirm the labels on the lines. They do not show enough to verify how height or spacing was measured.</p>
+      <p class="next" data-zh="复测时给树木编号，记录测距两端、相机位置及方向。测量树冠之间的实际距离还需要深度信息。">On a return visit, label the trees and record both endpoints, camera position and angle. A physical crown gap measurement also needs depth information.</p>
+      <a class="ref" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8557382/" target="_blank" rel="noopener noreferrer">van der Zee et al. (2021)</a></div>
+    </div>
+    <div class="conclusion">
+      <div class="eyebrow" data-zh="研究小结">Our conclusion</div>
+      <h3 data-zh="天空多的照片，冠间缝隙也更大吗？">Does more sky mean a larger crown gap?</h3>
+      <p id="result-text"></p>
+      <p data-zh="我们拍摄的两组树都能看到缝隙。测距照片中的三条线没有跨过冠隙，因此无法用这些读数判断哪一组树的实际缝隙更宽。">Both pairs had visible openings. None of the three measurement lines crossed a canopy gap, so we cannot use these readings to decide which pair had the wider physical gap.</p>
+    </div>
+  </div>
+</section>
+<section id="team" class="section team" aria-labelledby="team-title">
+  <div class="inner">
+    <div class="eyebrow" data-zh="跨学科科学项目">Collaborative Sciences Project</div>
+    <h2 id="team-title" data-zh="项目成员">The field team</h2>
+    <p class="lead" data-zh="我们用计算机科学分析照片，用生物学和物理学探讨枝条如何生长和摆动，再通过化学组的报告比较树下的落叶和土壤。环境系统与社会（ESS）组参与了项目分工，本页尚未收录独立的 ESS 报告。">We used computer science to analyse the photographs, biology and physics to explore how branches grow and move, and chemistry to compare litter and soil. Environmental Systems and Societies (ESS) is part of the team, with no separate report included here yet.</p>
+    <ul id="roster"></ul>
+    <footer><a class="brand" href="#overview"><svg class="icon"><use href="#leaf"/></svg>Canopy</a><span data-zh="照片与现场记录由项目小组提供">Photographs and field records by the project team</span><a href="#overview" data-zh="返回顶部">Back to top</a></footer>
+  </div>
+</section>
+</main>
+<dialog id="viewer" aria-labelledby="view-title">
+  <div class="viewer-bar"><h3 id="view-title"></h3><div><button type="button" id="zoom" aria-label="Zoom" data-za="缩放" aria-pressed="false"><svg class="icon"><use href="#scan"/></svg></button><button type="button" id="shut" aria-label="Close" data-za="关闭" autofocus><svg class="icon"><use href="#close"/></svg></button></div></div>
+  <div id="frame"><img id="view-img" alt=""></div>
+  <p id="view-text"></p>
+</dialog>
+<script src="photos.js"></script>
+<script src="data.js"></script>
+<script src="physics.js"></script>
+<script src="chemistry.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
